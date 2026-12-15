@@ -1,50 +1,268 @@
 <!doctype html>
-<html lang="it">
+<html lang="en" data-theme="light">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Martina Baltuzzi: publications and conferences</title>
-<meta name="claude:search" content="Pagina accademica di Martina Baltuzzi con l’elenco di pubblicazioni e conferenze, pensata per essere linkata in un CV. Elenco ordinato per anno, con due sezioni e testi segnaposto da sostituire.">
-<link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
-<style>
-:root{color-scheme:light;--bg:#f7f8fb;--ink:#18213d;--soft:#566082;--line:#cdd3e4;--mark:#1f3fa6;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#121728;--ink:#e8ebf5;--soft:#a4accb;--line:#303959;--mark:#9db2ff}}
-:root[data-theme="dark"]{color-scheme:dark;--bg:#121728;--ink:#e8ebf5;--soft:#a4accb;--line:#303959;--mark:#9db2ff}
-html{scroll-padding-top:env(safe-area-inset-top,0px)}
-body{margin:0;background:var(--bg);color:var(--ink);font:1.05rem/1.65 "Libre Caslon Text",Georgia,serif}
-main{max-width:46rem;margin:0 auto;padding:3.5rem 1.25rem}
-h1{font-size:2.4rem;line-height:1.15;font-weight:400;margin:0 0 .5rem}
-header p{color:var(--soft);margin:0 0 1rem}
-a{color:var(--mark);text-underline-offset:.2em}
-nav a{margin-right:1.25rem}
-h2{font-size:1.5rem;font-weight:700;margin:3rem 0 0;padding-bottom:.5rem;border-bottom:2px solid var(--ink)}
-ol{list-style:none;margin:0;padding:0}
-li{display:grid;grid-template-columns:4.5rem 1fr;gap:1rem;padding:1.1rem 0;border-bottom:1px solid var(--line)}
-time{color:var(--mark)}
-li p{margin:0}
-.d{color:var(--soft);font-size:.95rem}
-@media (max-width:30rem){li{grid-template-columns:1fr;gap:.25rem}h1{font-size:2rem}}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="description" content="Academic profile, research interests, publications and conference presentations of Martina Baltuzzi, PhD candidate in Law, Science and Technology at the University of Bologna and KU Leuven.">
+  <meta name="author" content="Martina Baltuzzi">
+  <meta name="theme-color" content="#f7f8fb">
+  <title>Martina Baltuzzi | Academic Profile</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #f7f8fb;
+      --paper: #fff;
+      --ink: #18213d;
+      --soft: #566082;
+      --line: #d8ddec;
+      --mark: #2949a5;
+      --wash: #edf1fa;
+      --shadow: 0 16px 48px rgba(24, 33, 61, .06);
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+    *, *::before, *::after { box-sizing: inherit; }
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) {
+        color-scheme: dark;
+        --bg: #121728; --paper: #191f33; --ink: #e8ebf5;
+        --soft: #a4accb; --line: #303959; --mark: #a9bbff;
+        --wash: #222b46; --shadow: 0 16px 48px rgba(0,0,0,.18);
+      }
+    }
+    :root[data-theme="dark"] {
+      color-scheme: dark;
+      --bg: #121728; --paper: #191f33; --ink: #e8ebf5;
+      --soft: #a4accb; --line: #303959; --mark: #a9bbff;
+      --wash: #222b46; --shadow: 0 16px 48px rgba(0,0,0,.18);
+    }
+    html { scroll-padding-top: 1.5rem; }
+    body {
+      margin: 0; background: var(--bg); color: var(--ink);
+      font: 1.02rem/1.7 "Libre Caslon Text", Georgia, serif;
+    }
+    a { color: var(--mark); text-underline-offset: .2em; text-decoration-thickness: 1px; }
+    a:hover { text-decoration-thickness: 2px; }
+    a:focus-visible, button:focus-visible { outline: 3px solid var(--mark); outline-offset: 3px; }
+    .skip-link { position: absolute; left: -9999px; top: 0; background: var(--paper); padding: .6rem 1rem; z-index: 10; }
+    .skip-link:focus { left: 1rem; top: 1rem; }
+    main { max-width: 58rem; margin: 0 auto; padding: 3.25rem 1.35rem 5rem; }
+    .topline { display:flex; align-items:center; justify-content:space-between; gap:1rem; margin-bottom:2.4rem; }
+    .eyebrow { color:var(--soft); font: .78rem/1.4 system-ui, sans-serif; letter-spacing:.13em; text-transform:uppercase; }
+    .theme-toggle { border:1px solid var(--line); background:var(--paper); color:var(--ink); border-radius:999px; padding:.45rem .8rem; cursor:pointer; font: .82rem system-ui,sans-serif; }
+    header { padding: 0 0 2rem; border-bottom: 1px solid var(--line); }
+    h1 { font-size: clamp(2.4rem, 7vw, 3.5rem); line-height:1.08; font-weight:400; letter-spacing:-.035em; margin:0 0 .55rem; }
+    .role { color:var(--soft); font-size:1.12rem; margin:0 0 1.15rem; }
+    .intro { max-width: 48rem; margin:0; }
+    .contact { display:flex; flex-wrap:wrap; gap:.45rem 1.25rem; margin-top:1.15rem; color:var(--soft); font-size:.92rem; }
+    .contact a { overflow-wrap:anywhere; }
+    nav { display:flex; flex-wrap:wrap; gap:.45rem 1.2rem; margin-top:1.6rem; font: .9rem system-ui,sans-serif; }
+    nav a { text-decoration:none; }
+    nav a:hover { text-decoration:underline; }
+    section { margin-top:2.9rem; }
+    h2 { font-size:1.48rem; line-height:1.25; font-weight:700; margin:0 0 1rem; padding-bottom:.55rem; border-bottom:2px solid var(--ink); }
+    h3 { font:700 .94rem/1.45 system-ui,sans-serif; letter-spacing:.015em; margin:0 0 .35rem; }
+    p { margin:.25rem 0 .55rem; }
+    .section-note { color:var(--soft); font-size:.92rem; margin-top:-.45rem; margin-bottom:1rem; }
+    .entries { list-style:none; margin:0; padding:0; }
+    .entry { display:grid; grid-template-columns:6.2rem minmax(0,1fr); gap:1.1rem; padding:1rem 0; border-bottom:1px solid var(--line); }
+    .year { color:var(--mark); font-variant-numeric:tabular-nums; white-space:nowrap; }
+    .entry p { margin:0; }
+    .detail { color:var(--soft); font-size:.91rem; margin-top:.3rem !important; }
+    .entry-title { font-style:italic; }
+    .tag { display:inline-block; margin:.45rem .35rem 0 0; padding:.12rem .5rem; border-radius:999px; background:var(--wash); color:var(--soft); font: .72rem/1.6 system-ui,sans-serif; }
+    .plain-list { list-style:none; margin:0; padding:0; }
+    .plain-list li { padding:.85rem 0; border-bottom:1px solid var(--line); }
+    .plain-list li:last-child, .entry:last-child { border-bottom:0; }
+    .meta { color:var(--soft); font-size:.9rem; }
+    .two-col { display:grid; grid-template-columns:1fr 1fr; gap:1.5rem 2.5rem; }
+    .two-col h3 { margin-bottom:.45rem; }
+    .award-year { color:var(--mark); font-variant-numeric:tabular-nums; margin-right:.45rem; }
+    footer { border-top:1px solid var(--line); margin-top:3rem; padding-top:1.2rem; color:var(--soft); font-size:.85rem; }
+    @media (max-width: 38rem) {
+      main { padding:2.2rem 1.1rem 3.5rem; }
+      .entry { grid-template-columns:1fr; gap:.15rem; }
+      .two-col { grid-template-columns:1fr; gap:1rem; }
+      .topline { margin-bottom:1.8rem; }
+    }
+    @media print {
+      :root { --bg:#fff; --paper:#fff; --ink:#111; --soft:#444; --line:#bbb; --mark:#222; --wash:#eee; }
+      body { background:#fff; font-size:10pt; }
+      main { max-width:none; padding:0; }
+      .theme-toggle, nav, .skip-link { display:none !important; }
+      a { color:inherit; }
+      section { break-inside:avoid; }
+      .entry { break-inside:avoid; }
+    }
+  </style>
 </head>
 <body>
-<main>
-<header>
-<h1>Martina Baltuzzi</h1>
-<p>PhD Student in Law, Science and Technology</p>
-<nav><a href="#Publications">Publications</a><a href="#Conferences">Conferences</a></nav>
-</header>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <main id="main">
+    <div class="topline">
+      <span class="eyebrow">Academic profile · Law, ethics & technology</span>
+      <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch colour theme">Dark mode</button>
+    </div>
 
-<h2 id="Publications">Publications</h2>
-<ol>
-<li><time>[Anno]</time><div><p><i>[Titolo dell’articolo]</i></p><p class="d">[Rivista, volume, numero, pagine]</p></div></li>
-<li><time>[Anno]</time><div><p><i>[Titolo del capitolo]</i></p><p class="d">In [curatori], [titolo del volume], [editore]</p></div></li>
-</ol>
+    <header>
+      <h1>Martina Baltuzzi</h1>
+      <p class="role">PhD Candidate in Law, Science and Technology · University of Bologna &amp; KU Leuven</p>
+      <p class="intro">I am a PhD candidate in Law, Science and Technology at the University of Bologna and a doctoral researcher in Law at KU Leuven, where I am enrolled in a co-tutelle programme. My research examines the epistemological, legal and ethical implications of digital twins in healthcare, with a particular focus on patient autonomy, data altruism and the ethics of care. More broadly, I am interested in the normative and ethical challenges raised by emerging technologies.</p>
+      <div class="contact" aria-label="Contact details">
+        <span>Email: <a href="mailto:martina.baltuzzi@unito.it">martina.baltuzzi@unito.it</a></span>
+        <span><a href="https://www.unibo.it/sitoweb/martina.baltuzzi2/en" target="_blank" rel="noopener noreferrer">University of Bologna profile</a></span>
+        <span><a href="https://phd.unibo.it/last-jd/en" target="_blank" rel="noopener noreferrer">LAST-JD programme</a></span>
+      </div>
+      <nav aria-label="Main navigation">
+        <a href="#research">Research</a>
+        <a href="#publications">Publications</a>
+        <a href="#conferences">Conferences</a>
+        <a href="#experience">Academic experience</a>
+        <a href="#education">Education</a>
+        <a href="#awards">Awards</a>
+      </nav>
+    </header>
 
-<h2 id="Conferences">Conferences</h2>
-<ol>
-<li><time>[Anno]</time><div><p><i>[Titolo dell’intervento]</i></p><p class="d">[Nome della conferenza], [ente], [città]</p></div></li>
-<li><time>[Anno]</time><div><p><i>[Titolo dell’intervento]</i></p><p class="d">[Nome della conferenza], [ente], [città]</p></div></li>
-</ol>
-</main>
+    <section id="research">
+      <h2>Research profile</h2>
+      <p>My current doctoral research investigates digital twins in healthcare from epistemological, legal and ethical perspectives. I am particularly interested in how predictive models and health data shape the understanding of patients, the exercise of autonomy, and the relationship between human care and technological mediation.</p>
+      <p class="meta">Research interests: digital twins in healthcare · data altruism and data donation · patient autonomy · ethics of care · AI governance · fundamental rights · autonomous mobility · algorithmic discrimination.</p>
+    </section>
+
+    <section id="publications">
+      <h2>Publications</h2>
+      <p class="section-note">Works are grouped by publication type and listed in reverse chronological order where dates are available. Forthcoming works are identified as such.</p>
+
+      <h3>Book chapters</h3>
+      <ol class="entries">
+        <li class="entry">
+          <time class="year">Forthcoming</time>
+          <div><p class="entry-title">The Role of Data Altruism in the Development of Medical Digital Twins.</p><p class="detail">Baltuzzi, M. In <em>Sensitive Data in the Artificial Intelligence Era</em>, Digital Law and Governance series. Routledge.</p></div>
+        </li>
+        <li class="entry">
+          <time class="year">2026</time>
+          <div><p class="entry-title">Il Gemello Digitale in Sanità.</p><p class="detail">Baltuzzi, M. In <em>Lineamenti di diritto sanitario europeo</em>, pp. 237–248. Napoli: Editoriale Scientifica. ISBN 9791223508022. <a href="https://hdl.handle.net/2318/2169853" target="_blank" rel="noopener noreferrer">Read publication</a>.</p></div>
+        </li>
+      </ol>
+
+      <h3 style="margin-top:1.5rem">Journal articles</h3>
+      <ol class="entries">
+        <li class="entry">
+          <time class="year">Forthcoming</time>
+          <div><p class="entry-title">Digital Twin e autonomia del paziente in medicina: mediazione umana nella prospettiva dell’etica della cura.</p><p class="detail">Baltuzzi, M. <em>Bioetica. Rivista interdisciplinare</em>.</p></div>
+        </li>
+        <li class="entry">
+          <time class="year">2025</time>
+          <div><p class="entry-title">Towards the Future of Mobility: Ethical and Legal Challenges of Autonomous Vehicles in Europe.</p><p class="detail">Baltuzzi, M. <em>Diritto e Politica dei Trasporti</em>, 14(1), pp. 133–148. <a href="https://hdl.handle.net/11585/1043757" target="_blank" rel="noopener noreferrer">Read publication</a>.</p></div>
+        </li>
+        <li class="entry">
+          <time class="year">2025</time>
+          <div><p class="entry-title">Le sfide normative delle auto a guida autonoma: tra uguaglianza e non-discriminazione.</p><p class="detail">Baltuzzi, M. <em>Urbanistica Informazioni</em>, no. 321, supplement.</p></div>
+        </li>
+      </ol>
+
+      <h3 style="margin-top:1.5rem">Conference proceedings</h3>
+      <ol class="entries">
+        <li class="entry">
+          <time class="year">Forthcoming</time>
+          <div><p class="entry-title">Digital Twins in Medicine: Navigating Autonomy and the Ethics of Care.</p><p class="detail">Baltuzzi, M. In <em>Atti SIpEIA 2026</em>, Téchne – Collana di Digital Humanities, vol. 2. Lithos Editrice.</p></div>
+        </li>
+        <li class="entry">
+          <time class="year">2026</time>
+          <div><p class="entry-title">The Patient as a Prediction: Four Epistemological Challenges of Digital Twins in Health.</p><p class="detail">Baltuzzi, M. In <em>Bias, Risk, Explainability and the Role of Logic and Logic Programming (BEWARE 2026)</em>, CEUR Workshop Proceedings, vol. 4332, pp. 1–6. <a href="https://ceur-ws.org/Vol-4332/paper4.pdf" target="_blank" rel="noopener noreferrer">Read paper</a>.</p></div>
+        </li>
+        <li class="entry">
+          <time class="year">2026</time>
+          <div><p class="entry-title">Data Donation for Digital Twins in Healthcare: Potential and Challenges in the European Context.</p><p class="detail">Baltuzzi, M. In <em>Artificial Intelligence for Biomedical Data</em>, Communications in Computer and Information Science, vol. 2696, pp. 186–193. Cham: Springer. <a href="https://doi.org/10.1007/978-3-032-17216-7_15" target="_blank" rel="noopener noreferrer">https://doi.org/10.1007/978-3-032-17216-7_15</a>.</p></div>
+        </li>
+      </ol>
+
+      <h3 style="margin-top:1.5rem">Science communication</h3>
+      <ol class="entries">
+        <li class="entry">
+          <time class="year">2026</time>
+          <div><p class="entry-title">Donare dati per curare meglio: una nuova forma di altruismo.</p><p class="detail">Baltuzzi, M. <em>Frida – Il forum della ricerca</em>, University of Turin, 15 June 2026. <a href="https://frida.unito.it/donare-dati-curare-meglio-una-nuova-forma-di-altruismo" target="_blank" rel="noopener noreferrer">Read article</a>.</p></div>
+        </li>
+      </ol>
+    </section>
+
+    <section id="conferences">
+      <h2>Conferences, workshops &amp; seminars</h2>
+      <ol class="entries">
+        <li class="entry"><time class="year">Oct 2026</time><div><p><strong>BEWARE 2026 – Bias, Risk, Explainability and the Role of Logic and Logic Programming</strong></p><p class="detail">Perugia, Italy. Oral presentation: <em>“The Patient as a Prediction: Four Epistemological Challenges of Digital Twins in Health”</em>. Joint Workshop @ AIxIA 2026.</p></div></li>
+        <li class="entry"><time class="year">Sep 2026</time><div><p><strong>VPH 2026 – 9th International Conference on the Virtual Physiological Human</strong></p><p class="detail">Milan, Italy. Oral presentation: <em>“Digital Twins in Healthcare: An Analysis within the EU Regulatory Framework”</em>; poster presentation on the doctoral research project.</p></div></li>
+        <li class="entry"><time class="year">Feb 2026</time><div><p><strong>SIpEIA Conference 2026 – Ethics for AI: Challenges, Opportunities, and Human-Centered Perspectives</strong></p><p class="detail">Rome, Italy. Oral presentation: <em>“Digital Twins in Medicine: Navigating Autonomy and the Ethics of Care”</em>, in the Accountability and Care session.</p></div></li>
+        <li class="entry"><time class="year">Nov 2025</time><div><p><strong>17th World Conference on Bioethics, Medical Ethics and Health Law</strong></p><p class="detail">Ljubljana, Slovenia. Oral presentation: <em>“Digital Twins in Healthcare. Norms, Epistemology and Ethics in Europe”</em>, in the Medical Law and Ethics session.</p></div></li>
+        <li class="entry"><time class="year">Oct 2025</time><div><p><strong>1st Workshop on Artificial Intelligence for Biomedical Data</strong></p><p class="detail">Bologna, Italy. Oral presentation: <em>“Digital Twins in Healthcare: Ethical Challenges of Data Donation”</em>. Held in conjunction with the 28th European Conference on Artificial Intelligence (ECAI 2025).</p></div></li>
+        <li class="entry"><time class="year">Oct 2025</time><div><p><strong>Artificial Intelligence and Sensitive Data Conference</strong></p><p class="detail">Parma, Italy. Oral presentation: <em>“Towards an Equitable Use of Digital Twins in Medicine: Opportunities and Risks of Data Altruism”</em>, as part of the conference on Artificial Intelligence and Sensitive Data: Challenges, Regulatory Solutions and the Protection of Fundamental Rights.</p></div></li>
+        <li class="entry"><time class="year">Dec 2024</time><div><p><strong>JURIX 2024 Doctoral Consortium</strong></p><p class="detail">Brno, Czech Republic. Participation in the Doctoral Consortium of the 37th International Conference on Legal Knowledge and Information Systems (JURIX), hosted by the Institute of Law and Technology at Masaryk University.</p></div></li>
+        <li class="entry"><time class="year">Oct 2024</time><div><p><strong>Seminar on Tort Law and AI</strong></p><p class="detail">University of Turin, Turin, Italy. Delivered a seminar as part of the Law and Technology course, focusing on the challenges posed to tort law by developments in artificial intelligence.</p></div></li>
+        <li class="entry"><time class="year">Jul 2024</time><div><p><strong>Workshop on Computational Law for Autonomous Cars (CLAC)</strong></p><p class="detail">European University Institute, Fiesole, Italy. Presentation on <em>Meaningful Human Control over Autonomous Vehicles</em>, within the CompuLaw project.</p></div></li>
+      </ol>
+    </section>
+
+    <section id="experience">
+      <h2>Academic experience</h2>
+      <ol class="entries">
+        <li class="entry"><time class="year">Apr–Oct 2024</time><div><p><strong>Research Fellow in Philosophy of Law · University of Turin</strong></p><p class="detail">Research at the Department of Law under the supervision of Professor Ugo Pagallo, focusing on the ethical and legal challenges of autonomous mobility and algorithmic discrimination.</p></div></li>
+        <li class="entry"><time class="year">Jan–Mar 2024</time><div><p><strong>Administrative Trainee · Polytechnic University of Turin</strong></p><p class="detail">Traineeship at the PhD School, involving the drafting of administrative documents, liaison with public entities and support in finalising contracts.</p></div></li>
+        <li class="entry"><time class="year">Jan–Jul 2023</time><div><p><strong>Administrative Collaborator · University of Turin</strong></p><p class="detail">Front- and back-office support for the University’s administrative offices.</p></div></li>
+      </ol>
+      <h3 style="margin-top:1.5rem">Other professional experience</h3>
+      <ul class="plain-list">
+        <li><strong>Legal Assistant · AROL S.p.A., Canelli, Italy</strong><p class="detail">Sep–Dec 2022. Legal and administrative assistance to the Head of Legal Department, including contract review, document management and communication with staff and customers.</p></li>
+        <li><strong>Legal Trainee · Pitagora S.p.A., Turin, Italy</strong><p class="detail">Jul–Aug 2022. Curricular internship involving assistance with litigation, acknowledgement letters and out-of-court legal documents.</p></li>
+        <li><strong>Private Tutor · Centro Studi Leonardo, Nizza Monferrato, Italy</strong><p class="detail">Apr 2021–Jul 2023. Tutoring in humanities and languages.</p></li>
+        <li><strong>Sports and Programme Assistant · La Rotonda, Nizza Monferrato, Italy</strong><p class="detail">Oct 2015–Sep 2019. Planning and organising educational and sports activities for children and adolescents.</p></li>
+      </ul>
+    </section>
+
+    <section id="education">
+      <h2>Education</h2>
+      <ol class="entries">
+        <li class="entry"><time class="year">Nov 2025–</time><div><p><strong>Doctorate in Law · KU Leuven</strong></p><p class="detail">Co-tutelle doctoral programme with the University of Bologna. Leuven, Belgium.</p></div></li>
+        <li class="entry"><time class="year">Oct 2024–</time><div><p><strong>Joint Doctorate in Law, Science and Technology · University of Bologna</strong></p><p class="detail">Bologna, Italy. <a href="https://phd.unibo.it/last-jd/en" target="_blank" rel="noopener noreferrer">LAST-JD programme website</a>.</p></div></li>
+        <li class="entry"><time class="year">2021–2023</time><div><p><strong>Master’s Degree in European Legal Studies · University of Turin</strong></p><p class="detail">Final grade: 110/110, cum laude and with merit.</p></div></li>
+        <li class="entry"><time class="year">2017–2021</time><div><p><strong>Bachelor’s Degree in Humanities · University of Turin</strong></p></div></li>
+      </ol>
+      <p class="meta" style="margin-top:1rem"><strong>Research abroad:</strong> Master’s thesis research period at the Technical University of Munich, Germany (August–September 2023), on the normative challenges of autonomous vehicles in relation to equality and non-discrimination.</p>
+    </section>
+
+    <section id="awards">
+      <h2>Honours &amp; awards</h2>
+      <ul class="plain-list">
+        <li><span class="award-year">Mar 2025</span><strong>Special Mention – “Emilio d’Alessio” Award</strong><p class="detail">Coordinamento Agende 21 Locali. Recognition for the Master’s thesis on sustainability, environmental management and sustainable development.</p></li>
+        <li><span class="award-year">Dec 2024</span><strong>First Prize – “Sandro Salvati” Master’s Thesis Award on Road Safety</strong><p class="detail">Fondazione ANIA, 6th edition, in the economic-juridical category.</p></li>
+      </ul>
+    </section>
+
+    <section id="languages">
+      <h2>Languages &amp; certificates</h2>
+      <div class="two-col">
+        <div><h3>Italian</h3><p class="meta">Native language</p></div>
+        <div><h3>English</h3><p class="meta">C1 – listening, reading, writing, spoken production and interaction. Cambridge Certificate in Advanced English; Language Empowerment for Academics (LEA), University of Bologna (2026).</p></div>
+        <div><h3>French</h3><p class="meta">A1 – basic user.</p></div>
+      </div>
+    </section>
+
+    <footer>
+      <p>Last updated: December 2026 · <a href="mailto:martina.baltuzzi@unito.it">Get in touch</a></p>
+    </footer>
+  </main>
+  <script>
+    (() => {
+      const root = document.documentElement;
+      const button = document.getElementById('themeToggle');
+      button.addEventListener('click', () => {
+        const next = root.dataset.theme === 'dark' ? 'light' : 'dark';
+        root.dataset.theme = next;
+        button.textContent = next === 'dark' ? 'Light mode' : 'Dark mode';
+        button.setAttribute('aria-label', next === 'dark' ? 'Switch to light theme' : 'Switch to dark theme');
+      });
+    })();
+  </script>
 </body>
 </html>
