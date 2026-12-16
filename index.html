@@ -1,3 +1,6 @@
+Ho mantenuto struttura, palette, modalità scura e selettore bilingue, applicando le modifiche richieste. Ho anche aggiunto una sezione autonoma **Awards / Premi**.
+
+```
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -52,8 +55,8 @@
       background: var(--background);
       color: var(--text);
       font-family: "DM Sans", sans-serif;
-      font-size: 15px;
-      line-height: 1.75;
+      font-size: 16px;
+      line-height: 1.8;
       transition: background 0.25s ease, color 0.25s ease;
     }
 
@@ -92,8 +95,7 @@
 
     .logo {
       font-family: "Libre Caslon Display", serif;
-      font-size: 25px;
-      letter-spacing: 0.01em;
+      font-size: 27px;
       color: var(--text);
       white-space: nowrap;
     }
@@ -106,7 +108,7 @@
 
     nav a {
       color: var(--muted);
-      font-size: 12px;
+      font-size: 13px;
       font-weight: 600;
       letter-spacing: 0.04em;
       text-transform: uppercase;
@@ -129,7 +131,7 @@
       padding: 7px 11px;
       border-radius: 30px;
       font-family: inherit;
-      font-size: 11px;
+      font-size: 12px;
       font-weight: 600;
       cursor: pointer;
       transition: all 0.2s ease;
@@ -146,7 +148,7 @@
 
     .eyebrow {
       color: var(--accent);
-      font-size: 11px;
+      font-size: 13px;
       font-weight: 700;
       letter-spacing: 0.16em;
       text-transform: uppercase;
@@ -159,7 +161,7 @@
 
     h1 {
       font-family: "Libre Caslon Display", serif;
-      font-size: clamp(52px, 8vw, 88px);
+      font-size: clamp(58px, 8vw, 94px);
       line-height: 1.04;
       letter-spacing: -0.025em;
       max-width: 800px;
@@ -168,15 +170,15 @@
 
     .hero-subtitle {
       color: var(--muted);
-      font-size: 17px;
-      max-width: 650px;
+      font-size: 19px;
+      max-width: 700px;
       line-height: 1.8;
     }
 
     .hero-description {
       margin-top: 27px;
-      max-width: 690px;
-      font-size: 15px;
+      max-width: 720px;
+      font-size: 16px;
     }
 
     .hero-meta {
@@ -185,7 +187,7 @@
       gap: 12px 25px;
       margin-top: 35px;
       color: var(--muted);
-      font-size: 12px;
+      font-size: 14px;
     }
 
     .hero-meta span::before {
@@ -206,25 +208,11 @@
       margin-bottom: 38px;
     }
 
-    .section-number {
-      color: var(--accent);
-      font-size: 11px;
-      font-weight: 700;
-      letter-spacing: 0.14em;
-    }
-
-    h2 {
+    .section-heading h2 {
       font-family: "Libre Caslon Display", serif;
-      font-size: 39px;
+      font-size: 43px;
       line-height: 1.15;
       margin-top: -8px;
-    }
-
-    .section-intro {
-      color: var(--muted);
-      max-width: 680px;
-      margin-top: 13px;
-      font-size: 14px;
     }
 
     .content {
@@ -246,12 +234,12 @@
 
     .entry-date {
       color: var(--muted);
-      font-size: 12px;
+      font-size: 14px;
       line-height: 1.6;
     }
 
     .entry-title {
-      font-size: 15px;
+      font-size: 16px;
       font-weight: 600;
       line-height: 1.55;
       margin-bottom: 5px;
@@ -259,18 +247,18 @@
 
     .entry-subtitle {
       color: var(--muted);
-      font-size: 13px;
+      font-size: 14px;
       margin-bottom: 7px;
     }
 
     .entry-description {
-      font-size: 13px;
-      line-height: 1.75;
+      font-size: 15px;
+      line-height: 1.8;
     }
 
     .subheading {
       font-family: "Libre Caslon Display", serif;
-      font-size: 26px;
+      font-size: 28px;
       margin: 36px 0 15px;
     }
 
@@ -289,22 +277,22 @@
     }
 
     .publication-title {
-      font-size: 14px;
+      font-size: 16px;
       font-weight: 600;
       line-height: 1.6;
     }
 
     .publication-details {
       color: var(--muted);
-      font-size: 12px;
+      font-size: 14px;
       margin-top: 5px;
-      line-height: 1.7;
+      line-height: 1.8;
     }
 
     .publication-link {
       display: inline-block;
       margin-top: 5px;
-      font-size: 12px;
+      font-size: 14px;
     }
 
     .tag {
@@ -313,7 +301,7 @@
       color: var(--accent);
       padding: 3px 9px;
       border-radius: 20px;
-      font-size: 10px;
+      font-size: 11px;
       font-weight: 600;
       margin-top: 8px;
       margin-right: 5px;
@@ -335,7 +323,7 @@
 
     .other-card h3 {
       font-family: "Libre Caslon Display", serif;
-      font-size: 23px;
+      font-size: 25px;
       margin-bottom: 15px;
     }
 
@@ -349,11 +337,11 @@
     }
 
     .other-card .entry-title {
-      font-size: 13px;
+      font-size: 15px;
     }
 
     .other-card .entry-description {
-      font-size: 12px;
+      font-size: 14px;
     }
 
     .languages {
@@ -366,14 +354,14 @@
     .language-item {
       border: 1px solid var(--border);
       padding: 7px 13px;
-      font-size: 12px;
+      font-size: 14px;
       border-radius: 30px;
     }
 
     footer {
       padding: 35px 0 45px;
       color: var(--muted);
-      font-size: 11px;
+      font-size: 13px;
     }
 
     .footer-inner {
@@ -386,7 +374,7 @@
     .footer-name {
       font-family: "Libre Caslon Display", serif;
       color: var(--text);
-      font-size: 20px;
+      font-size: 22px;
     }
 
     [data-lang="it"] {
@@ -399,18 +387,6 @@
 
     html[lang="it"] [data-lang="it"] {
       display: initial;
-    }
-
-    .block-lang[data-lang="it"] {
-      display: none;
-    }
-
-    html[lang="it"] .block-lang[data-lang="en"] {
-      display: none;
-    }
-
-    html[lang="it"] .block-lang[data-lang="it"] {
-      display: block;
     }
 
     @media (max-width: 850px) {
@@ -447,20 +423,20 @@
       }
 
       .logo {
-        font-size: 21px;
+        font-size: 23px;
       }
 
       .control-button {
         padding: 6px 9px;
-        font-size: 10px;
+        font-size: 11px;
       }
 
       h1 {
-        font-size: 55px;
+        font-size: 58px;
       }
 
-      h2 {
-        font-size: 34px;
+      .section-heading h2 {
+        font-size: 37px;
       }
 
       .entry {
@@ -494,30 +470,13 @@
       <a href="#" class="logo">Martina Baltuzzi</a>
 
       <nav>
-        <a href="#about">
-          <span data-lang="en">About</span>
-          <span data-lang="it">Profilo</span>
-        </a>
-        <a href="#experience">
-          <span data-lang="en">Experience</span>
-          <span data-lang="it">Esperienza</span>
-        </a>
-        <a href="#education">
-          <span data-lang="en">Education</span>
-          <span data-lang="it">Formazione</span>
-        </a>
-        <a href="#publications">
-          <span data-lang="en">Publications</span>
-          <span data-lang="it">Pubblicazioni</span>
-        </a>
-        <a href="#conferences">
-          <span data-lang="en">Conferences</span>
-          <span data-lang="it">Conferenze</span>
-        </a>
-        <a href="#other">
-          <span data-lang="en">Other</span>
-          <span data-lang="it">Altro</span>
-        </a>
+        <a href="#about"><span data-lang="en">About</span><span data-lang="it">Profilo</span></a>
+        <a href="#experience"><span data-lang="en">Experience</span><span data-lang="it">Esperienza</span></a>
+        <a href="#education"><span data-lang="en">Education</span><span data-lang="it">Formazione</span></a>
+        <a href="#publications"><span data-lang="en">Publications</span><span data-lang="it">Pubblicazioni</span></a>
+        <a href="#conferences"><span data-lang="en">Conferences</span><span data-lang="it">Conferenze</span></a>
+        <a href="#other"><span data-lang="en">Other</span><span data-lang="it">Altro</span></a>
+        <a href="#awards"><span data-lang="en">Awards</span><span data-lang="it">Premi</span></a>
       </nav>
 
       <div class="controls">
@@ -537,8 +496,7 @@
       <h1>Martina<br>Baltuzzi</h1>
 
       <p class="hero-subtitle">
-        <span data-lang="en">PhD Student in Law, Science and Technology</span>
-        <span data-lang="it">Dottoranda in Diritto, Scienza e Tecnologia</span>
+        PhD Student in Law, Science and Technology
       </p>
 
       <p class="hero-description" data-lang="en">
@@ -558,62 +516,53 @@
       </p>
 
       <div class="hero-meta">
-        <span>
-          <span data-lang="en">Law and Technology</span>
-          <span data-lang="it">Diritto e tecnologia</span>
-        </span>
-        <span>
-          <span data-lang="en">Artificial Intelligence</span>
-          <span data-lang="it">Intelligenza artificiale</span>
-        </span>
-        <span>
-          <span data-lang="en">Digital Health</span>
-          <span data-lang="it">Sanità digitale</span>
-        </span>
+        <span><span data-lang="en">Law and Technology</span><span data-lang="it">Diritto e tecnologia</span></span>
+        <span><span data-lang="en">Artificial Intelligence</span><span data-lang="it">Intelligenza artificiale</span></span>
+        <span><span data-lang="en">Digital Health</span><span data-lang="it">Sanità digitale</span></span>
       </div>
     </section>
 
     <main>
-      <!-- EXPERIENCE -->
+
+      <!-- PROFESSIONAL EXPERIENCE -->
       <section id="experience">
         <div class="section-heading">
-          <div class="section-number">01 / EXPERIENCE</div>
+          <div></div>
           <div>
             <h2>
               <span data-lang="en">Professional experience</span>
               <span data-lang="it">Esperienza professionale</span>
             </h2>
-            <p class="section-intro" data-lang="en">
-              Academic, research and professional activities.
-            </p>
-            <p class="section-intro" data-lang="it">
-              Attività accademiche, di ricerca e professionali.
-            </p>
           </div>
         </div>
 
         <div class="content">
+
           <div class="entry">
             <div class="entry-date">2024 – present</div>
             <div>
               <div class="entry-title">
-                <span data-lang="en">PhD Student in Law, Science and Technology</span>
-                <span data-lang="it">Dottorato di ricerca in Diritto, Scienza e Tecnologia</span>
+                PhD Student in Law, Science and Technology
               </div>
               <div class="entry-subtitle">
                 University of Bologna · KU Leuven
               </div>
               <p class="entry-description" data-lang="en">
-                Joint doctoral programme focused on the legal and ethical
-                implications of emerging technologies, with particular
-                attention to artificial intelligence and digital twins
-                in healthcare.
+                Doctoral research at the University of Bologna within the
+                Law, Science and Technology programme, in co-tutelle with
+                KU Leuven, where I am also pursuing a PhD in Law.
+                My research focuses on the legal and ethical implications
+                of emerging technologies, particularly artificial
+                intelligence and digital twins in healthcare.
               </p>
               <p class="entry-description" data-lang="it">
-                Percorso di dottorato congiunto incentrato sulle implicazioni
-                giuridiche ed etiche delle tecnologie emergenti, con particolare
-                attenzione all'intelligenza artificiale e ai gemelli digitali
-                in ambito sanitario.
+                Dottorato di ricerca presso l'Università di Bologna nell'ambito
+                del programma Law, Science and Technology, in cotutela con
+                KU Leuven, dove svolgo parallelamente un dottorato in Diritto.
+                La mia ricerca si concentra sulle implicazioni giuridiche ed
+                etiche delle tecnologie emergenti, con particolare attenzione
+                all'intelligenza artificiale e ai gemelli digitali in ambito
+                sanitario.
               </p>
             </div>
           </div>
@@ -692,13 +641,14 @@
               <div class="entry-subtitle">Centro Studi Leonardo, Nizza Monferrato</div>
             </div>
           </div>
+
         </div>
       </section>
 
       <!-- EDUCATION -->
       <section id="education">
         <div class="section-heading">
-          <div class="section-number">02 / EDUCATION</div>
+          <div></div>
           <div>
             <h2>
               <span data-lang="en">Education</span>
@@ -708,13 +658,6 @@
         </div>
 
         <div class="content">
-          <div class="entry">
-            <div class="entry-date">2024 – present</div>
-            <div>
-              <div class="entry-title">PhD in Law, Science and Technology</div>
-              <div class="entry-subtitle">University of Bologna · KU Leuven</div>
-            </div>
-          </div>
 
           <div class="entry">
             <div class="entry-date">2021 – 2023</div>
@@ -724,9 +667,7 @@
                 <span data-lang="it">Laurea magistrale in European Legal Studies</span>
               </div>
               <div class="entry-subtitle">University of Turin</div>
-              <p class="entry-description">
-                110/110 cum laude and with merit
-              </p>
+              <p class="entry-description">110/110 cum laude and with merit</p>
             </div>
           </div>
 
@@ -778,20 +719,12 @@
       <!-- PUBLICATIONS -->
       <section id="publications">
         <div class="section-heading">
-          <div class="section-number">03 / PUBLICATIONS</div>
+          <div></div>
           <div>
             <h2>
               <span data-lang="en">Selected publications</span>
               <span data-lang="it">Pubblicazioni selezionate</span>
             </h2>
-            <p class="section-intro" data-lang="en">
-              Books, journal articles, conference proceedings and
-              science communication.
-            </p>
-            <p class="section-intro" data-lang="it">
-              Contributi in volume, articoli scientifici, atti di convegno
-              e divulgazione scientifica.
-            </p>
           </div>
         </div>
 
@@ -938,18 +871,12 @@
       <!-- CONFERENCES -->
       <section id="conferences">
         <div class="section-heading">
-          <div class="section-number">04 / CONFERENCES</div>
+          <div></div>
           <div>
             <h2>
               <span data-lang="en">Conferences & seminars</span>
               <span data-lang="it">Conferenze e seminari</span>
             </h2>
-            <p class="section-intro" data-lang="en">
-              Selected presentations, workshops and academic events.
-            </p>
-            <p class="section-intro" data-lang="it">
-              Selezione di interventi, workshop ed eventi accademici.
-            </p>
           </div>
         </div>
 
@@ -958,7 +885,9 @@
           <div class="entry">
             <div class="entry-date">October 2026 · Perugia</div>
             <div>
-              <div class="entry-title">BEWARE 2026 – Bias, Risk, Explainability and the Role of Logic and Logic Programming</div>
+              <div class="entry-title">
+                BEWARE 2026 – Bias, Risk, Explainability and the Role of Logic and Logic Programming
+              </div>
               <p class="entry-description">
                 Presentation: “The Patient as a Prediction: Four Epistemological
                 Challenges of Digital Twins in Health”.
@@ -969,7 +898,9 @@
           <div class="entry">
             <div class="entry-date">September 2026 · Milan</div>
             <div>
-              <div class="entry-title">VPH 2026 – 9th International Conference on the Virtual Physiological Human</div>
+              <div class="entry-title">
+                VPH 2026 – 9th International Conference on the Virtual Physiological Human
+              </div>
               <p class="entry-description" data-lang="en">
                 Oral presentation on the EU regulatory framework for digital
                 twins in healthcare and presentation of doctoral research.
@@ -995,7 +926,9 @@
           <div class="entry">
             <div class="entry-date">November 2025 · Ljubljana</div>
             <div>
-              <div class="entry-title">17th World Conference Bioethics, Medical Ethics and Health Law</div>
+              <div class="entry-title">
+                17th World Conference Bioethics, Medical Ethics and Health Law
+              </div>
               <p class="entry-description">
                 Presentation: “Digital Twins in Healthcare. Norms,
                 Epistemology and Ethics in Europe”.
@@ -1021,7 +954,9 @@
           <div class="entry">
             <div class="entry-date">October 2025 · Parma</div>
             <div>
-              <div class="entry-title">Artificial Intelligence and Sensitive Data Conference</div>
+              <div class="entry-title">
+                Artificial Intelligence and Sensitive Data Conference
+              </div>
               <p class="entry-description" data-lang="en">
                 Presentation on the equitable use of digital twins in medicine
                 and data altruism.
@@ -1053,7 +988,9 @@
           <div class="entry">
             <div class="entry-date">July 2024 · Fiesole</div>
             <div>
-              <div class="entry-title">Workshop on Computational Law for Autonomous Cars (CLAC)</div>
+              <div class="entry-title">
+                Workshop on Computational Law for Autonomous Cars (CLAC)
+              </div>
               <p class="entry-description" data-lang="en">
                 Presentation on meaningful human control over autonomous vehicles.
                 European University Institute.
@@ -1071,20 +1008,12 @@
       <!-- OTHER ACTIVITIES -->
       <section id="other">
         <div class="section-heading">
-          <div class="section-number">05 / OTHER ACTIVITIES</div>
+          <div></div>
           <div>
             <h2>
               <span data-lang="en">Other activities</span>
               <span data-lang="it">Altre attività</span>
             </h2>
-            <p class="section-intro" data-lang="en">
-              Teaching, academic service, international contributions,
-              journalism and extracurricular achievements.
-            </p>
-            <p class="section-intro" data-lang="it">
-              Didattica, attività accademiche, contributi internazionali,
-              giornalismo e riconoscimenti extrascolastici.
-            </p>
           </div>
         </div>
 
@@ -1166,49 +1095,48 @@
               </div>
               <div class="entry-subtitle">La Nuova Provincia di Asti</div>
             </div>
-
-            <div class="entry">
-              <div class="entry-date">2016</div>
-              <div class="entry-title">
-                <span data-lang="en">Premio Lions Cesare Pavese</span>
-                <span data-lang="it">Premio Lions Cesare Pavese</span>
-              </div>
-              <p class="entry-description" data-lang="en">
-                Third place, according to personal records.
-              </p>
-              <p class="entry-description" data-lang="it">
-                Terzo posto, secondo le informazioni personali.
-              </p>
-            </div>
           </div>
 
-          <div class="other-card">
-            <h3>
-              <span data-lang="en">Competitions & achievements</span>
-              <span data-lang="it">Concorsi e riconoscimenti</span>
-            </h3>
+        </div>
+      </section>
 
-            <div class="entry">
-              <div class="entry-date">2017</div>
+      <!-- AWARDS -->
+      <section id="awards">
+        <div class="section-heading">
+          <div></div>
+          <div>
+            <h2>
+              <span data-lang="en">Awards & achievements</span>
+              <span data-lang="it">Premi e riconoscimenti</span>
+            </h2>
+          </div>
+        </div>
+
+        <div class="content">
+
+          <div class="entry">
+            <div class="entry-date">2017</div>
+            <div>
               <div class="entry-title">
                 <span data-lang="en">National finalist – Olympics of Culture and Talent</span>
                 <span data-lang="it">Finalista nazionale – Olimpiadi della Cultura e del Talento</span>
               </div>
-              <p class="entry-description" data-lang="en">
-                Member of the team representing Istituto Nostra Signora
-                delle Grazie, Nizza Monferrato.
-              </p>
-              <p class="entry-description" data-lang="it">
-                Componente della squadra dell'Istituto Nostra Signora
-                delle Grazie di Nizza Monferrato.
-              </p>
             </div>
+          </div>
 
-            <div class="entry">
-              <div class="entry-date">
-                <span data-lang="en">Middle school</span>
-                <span data-lang="it">Scuola secondaria di primo grado</span>
-              </div>
+          <div class="entry">
+            <div class="entry-date">2016</div>
+            <div>
+              <div class="entry-title">Premio Lions Cesare Pavese</div>
+            </div>
+          </div>
+
+          <div class="entry">
+            <div class="entry-date">
+              <span data-lang="en">Middle school</span>
+              <span data-lang="it">Scuola secondaria di primo grado</span>
+            </div>
+            <div>
               <div class="entry-title">
                 <span data-lang="en">National finalist – Mathematics Olympics</span>
                 <span data-lang="it">Finalista nazionale – Olimpiadi di Matematica</span>
@@ -1218,6 +1146,7 @@
 
         </div>
       </section>
+
     </main>
 
     <footer>
@@ -1278,3 +1207,4 @@
   </script>
 </body>
 </html>
+```
