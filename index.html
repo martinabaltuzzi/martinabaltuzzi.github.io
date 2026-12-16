@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Academic website of Martina Baltuzzi, PhD candidate in Law, Science and Technology.">
-  <title>Martina Baltuzzi | Academic Profile</title>
+  <meta name="description" content="Personal website of Martina Baltuzzi.">
+  <title>Martina Baltuzzi</title>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -35,9 +35,7 @@
       --shadow: 0 8px 30px rgba(0, 0, 0, 0.12);
     }
 
-    * {
-      box-sizing: border-box;
-    }
+    * { box-sizing: border-box; }
 
     html {
       scroll-behavior: smooth;
@@ -60,9 +58,7 @@
       transition: opacity 0.2s ease;
     }
 
-    a:hover {
-      opacity: 0.72;
-    }
+    a:hover { opacity: 0.72; }
 
     .container {
       width: min(1080px, calc(100% - 48px));
@@ -199,9 +195,7 @@
       border-bottom: 1px solid var(--border);
     }
 
-    .section-heading {
-      margin-bottom: 34px;
-    }
+    .section-heading { margin-bottom: 34px; }
 
     .section-heading h2 {
       font-size: 43px;
@@ -281,9 +275,7 @@
       margin: 8px 5px 0 0;
     }
 
-    .publication-group {
-      margin-bottom: 34px;
-    }
+    .publication-group { margin-bottom: 34px; }
 
     .publication-group h3 {
       font-size: 24px;
@@ -296,9 +288,7 @@
       border-top: 1px solid var(--border);
     }
 
-    .publication:first-of-type {
-      border-top: 0;
-    }
+    .publication:first-of-type { border-top: 0; }
 
     .publication-title {
       font-size: 15px;
@@ -354,9 +344,7 @@
       margin: 42px 0 20px;
     }
 
-    .subsection-title:first-child {
-      margin-top: 0;
-    }
+    .subsection-title:first-child { margin-top: 0; }
 
     .language-grid {
       display: grid;
@@ -390,9 +378,7 @@
       margin-top: 5px;
     }
 
-    .contact-section {
-      padding-bottom: 90px;
-    }
+    .contact-section { padding-bottom: 90px; }
 
     .contact-card {
       background: var(--surface);
@@ -430,22 +416,14 @@
       flex-wrap: wrap;
     }
 
-    [data-lang="it"] {
-      display: none;
-    }
+    [data-lang="it"] { display: none; }
 
-    html[lang="it"] [data-lang="en"] {
-      display: none;
-    }
+    html[lang="it"] [data-lang="en"] { display: none; }
 
-    html[lang="it"] [data-lang="it"] {
-      display: revert;
-    }
+    html[lang="it"] [data-lang="it"] { display: revert; }
 
     @media (max-width: 900px) {
-      nav {
-        display: none;
-      }
+      nav { display: none; }
 
       .hero {
         gap: 40px;
@@ -459,17 +437,11 @@
     }
 
     @media (max-width: 650px) {
-      .container {
-        width: min(100% - 36px, 540px);
-      }
+      .container { width: min(100% - 36px, 540px); }
 
-      .header-inner {
-        min-height: 64px;
-      }
+      .header-inner { min-height: 64px; }
 
-      .brand {
-        font-size: 22px;
-      }
+      .brand { font-size: 22px; }
 
       .hero {
         grid-template-columns: 1fr;
@@ -484,17 +456,11 @@
         height: 230px;
       }
 
-      h1 {
-        font-size: 53px;
-      }
+      h1 { font-size: 53px; }
 
-      section {
-        padding: 58px 0;
-      }
+      section { padding: 58px 0; }
 
-      .section-heading h2 {
-        font-size: 36px;
-      }
+      .section-heading h2 { font-size: 36px; }
 
       .entry {
         grid-template-columns: 1fr;
@@ -503,13 +469,9 @@
       }
 
       .card-grid,
-      .language-grid {
-        grid-template-columns: 1fr;
-      }
+      .language-grid { grid-template-columns: 1fr; }
 
-      .contact-card {
-        padding: 23px;
-      }
+      .contact-card { padding: 23px; }
     }
   </style>
 </head>
@@ -537,6 +499,7 @@
 
   <main>
     <div class="container">
+
       <section class="hero" id="home">
         <div>
           <div class="eyebrow">
@@ -1064,6 +1027,7 @@
         </div>
       </section>
 
+      <!-- AWARDS: only the three recent awards remain here -->
       <section id="awards">
         <div class="section-heading">
           <div class="eyebrow">
@@ -1131,33 +1095,6 @@
               </p>
             </div>
           </article>
-
-          <article class="entry">
-            <div class="entry-date">2017</div>
-            <div class="entry-content">
-              <h3>
-                <span data-lang="en">National Finalist – Olympics of Culture and Talent</span>
-                <span data-lang="it">Finalista nazionale – Olimpiadi della Cultura e del Talento</span>
-              </h3>
-            </div>
-          </article>
-
-          <article class="entry">
-            <div class="entry-date">2016</div>
-            <div class="entry-content">
-              <h3>Premio Lions Cesare Pavese</h3>
-            </div>
-          </article>
-
-          <article class="entry">
-            <div class="entry-date">2012</div>
-            <div class="entry-content">
-              <h3>
-                <span data-lang="en">National Finalist – Mathematics Olympics</span>
-                <span data-lang="it">Finalista nazionale – Olimpiadi di Matematica</span>
-              </h3>
-            </div>
-          </article>
         </div>
       </section>
 
@@ -1219,6 +1156,7 @@
         </div>
       </section>
 
+      <!-- OTHER ACTIVITIES: supplementary experiences and older achievements -->
       <section id="other">
         <div class="section-heading">
           <div class="eyebrow">
@@ -1232,37 +1170,6 @@
         </div>
 
         <div class="card-grid">
-          <article class="info-card">
-            <div class="card-date">2024 – present</div>
-            <h3>
-              <span data-lang="en">Examination Activities – Philosophy of Law</span>
-              <span data-lang="it">Attività d'esame – Filosofia del diritto</span>
-            </h3>
-            <p data-lang="en">
-              Examination activities in Philosophy of Law at the University of Turin.
-            </p>
-            <p data-lang="it">
-              Attività di supporto agli esami di Filosofia del diritto presso
-              l'Università di Torino.
-            </p>
-          </article>
-
-          <article class="info-card">
-            <div class="card-date">11/2026</div>
-            <h3>
-              <span data-lang="en">Blind Peer Reviewer – ETHICOMP 2027</span>
-              <span data-lang="it">Revisore anonimo – ETHICOMP 2027</span>
-            </h3>
-            <p data-lang="en">
-              Blind peer reviewer for abstract submissions to the panel
-              “Ethics, Law, and Governance of Dual-Use Technologies”.
-            </p>
-            <p data-lang="it">
-              Revisione anonima degli abstract sottoposti al panel
-              “Ethics, Law, and Governance of Dual-Use Technologies”.
-            </p>
-          </article>
-
           <article class="info-card">
             <div class="card-date">11/2026</div>
             <h3>
@@ -1302,41 +1209,70 @@
           </article>
         </div>
 
+        <!-- Older achievements are grouped separately from recent awards -->
         <h3 class="subsection-title">
-          <span data-lang="en">Teaching & Academic Service</span>
-          <span data-lang="it">Didattica e attività accademiche</span>
+          <span data-lang="en">Previous Achievements</span>
+          <span data-lang="it">Riconoscimenti precedenti</span>
         </h3>
 
         <div class="card-grid">
           <article class="info-card">
+            <div class="card-date">2017</div>
             <h3>
-              <span data-lang="en">Examination Activities in Philosophy of Law</span>
-              <span data-lang="it">Attività d'esame in Filosofia del diritto</span>
+              <span data-lang="en">National Finalist – Olympics of Culture and Talent</span>
+              <span data-lang="it">Finalista nazionale – Olimpiadi della Cultura e del Talento</span>
             </h3>
-            <div class="card-date">University of Turin · 2024 – present</div>
+          </article>
+
+          <article class="info-card">
+            <div class="card-date">2016</div>
+            <h3>Premio Lions Cesare Pavese</h3>
+          </article>
+
+          <article class="info-card">
+            <div class="card-date">2012</div>
+            <h3>
+              <span data-lang="en">National Finalist – Mathematics Olympics</span>
+              <span data-lang="it">Finalista nazionale – Olimpiadi di Matematica</span>
+            </h3>
+          </article>
+        </div>
+
+        <!-- Academic service is kept together and is not repeated elsewhere -->
+        <h3 class="subsection-title">
+          <span data-lang="en">Academic Service</span>
+          <span data-lang="it">Attività accademiche</span>
+        </h3>
+
+        <div class="card-grid">
+          <article class="info-card">
+            <div class="card-date">2024 – present</div>
+            <h3>
+              <span data-lang="en">Examination Activities – Philosophy of Law</span>
+              <span data-lang="it">Attività d'esame – Filosofia del diritto</span>
+            </h3>
             <p data-lang="en">
-              Participation in examination activities for the Philosophy of Law
-              course at the University of Turin.
+              Examination activities in Philosophy of Law at the University of Turin.
             </p>
             <p data-lang="it">
-              Partecipazione alle attività d'esame del corso di Filosofia del diritto
-              presso l'Università di Torino.
+              Attività di supporto agli esami di Filosofia del diritto presso
+              l'Università di Torino.
             </p>
           </article>
 
           <article class="info-card">
+            <div class="card-date">11/2026</div>
             <h3>
-              <span data-lang="en">Seminar on Tort Law and AI</span>
-              <span data-lang="it">Seminario su responsabilità civile e IA</span>
+              <span data-lang="en">Blind Peer Reviewer – ETHICOMP 2027</span>
+              <span data-lang="it">Revisore anonimo – ETHICOMP 2027</span>
             </h3>
-            <div class="card-date">University of Turin · 10/2024</div>
             <p data-lang="en">
-              Seminar delivered within the Law and Technology course, focusing on
-              the challenges posed to tort law by developments in Artificial Intelligence.
+              Blind peer reviewer for abstract submissions to the panel
+              “Ethics, Law, and Governance of Dual-Use Technologies”.
             </p>
             <p data-lang="it">
-              Seminario tenuto nell'ambito del corso Law and Technology, dedicato
-              alle sfide poste all'illecito civile dagli sviluppi dell'intelligenza artificiale.
+              Revisione anonima degli abstract sottoposti al panel
+              “Ethics, Law, and Governance of Dual-Use Technologies”.
             </p>
           </article>
         </div>
@@ -1445,6 +1381,7 @@
           <a href="mailto:martina.baltuzzi@unito.it">martina.baltuzzi@unito.it ↗</a>
         </div>
       </section>
+
     </div>
   </main>
 
