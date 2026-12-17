@@ -221,9 +221,17 @@
       height:260px;
     }
 
+    .conference-gallery {
+      display:grid;
+      grid-template-columns:repeat(3,minmax(0,1fr));
+      gap:14px;
+      margin-top:22px;
+    }
+
     .conference-photo {
-      max-width:580px;
-      height:230px;
+      max-width:none;
+      height:155px;
+      margin:0;
     }
 
     .prize-photo {
@@ -496,8 +504,14 @@
         height:210px;
       }
 
+      .conference-gallery {
+        grid-template-columns:1fr;
+        gap:12px;
+      }
+
       .conference-photo {
-        height:190px;
+        height:170px;
+        max-width:100%;
       }
 
       .prize-photo {
@@ -973,20 +987,22 @@
 
     </div>
 
-    <figure class="editorial-photo conference-photo">
-      <img src="conference1.jpg" alt="Academic conference presentation" loading="lazy">
-      <figcaption>Academic conferences and research exchange</figcaption>
-    </figure>
+    <div class="conference-gallery">
+      <figure class="editorial-photo conference-photo">
+        <img src="conference1.jpg" alt="Academic conference presentation" loading="lazy">
+        <figcaption>Academic conferences and research exchange</figcaption>
+      </figure>
 
-    <figure class="editorial-photo conference-photo">
-      <img src="conference2.jpg" alt="Virtual Physiological Human conference" loading="lazy">
-      <figcaption>VPH · International research conference</figcaption>
-    </figure>
+      <figure class="editorial-photo conference-photo">
+        <img src="conference2.jpg" alt="Virtual Physiological Human conference" loading="lazy">
+        <figcaption>VPH · International research conference</figcaption>
+      </figure>
 
-    <figure class="editorial-photo conference-photo">
-      <img src="conference3.jpg" alt="SIpEIA academic conference" loading="lazy">
-      <figcaption>SIpEIA · Ethics for AI</figcaption>
-    </figure>
+      <figure class="editorial-photo conference-photo">
+        <img src="conference3.jpg" alt="SIpEIA academic conference" loading="lazy">
+        <figcaption>SIpEIA · Ethics for AI</figcaption>
+      </figure>
+    </div>
   </section>
 
   <section id="awards">
