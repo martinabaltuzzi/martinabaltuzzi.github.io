@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en" data-theme="light">
 <head>
@@ -164,8 +165,10 @@ h1 {
 
 .gallery-main {
   width: 100%;
-  aspect-ratio: 4 / 4.7;
+  aspect-ratio: 1.18 / 1;
+  height: auto;
   object-fit: cover;
+  object-position: center;
   border-radius: 50%;
   display: block;
   background: var(--surface);
@@ -371,12 +374,14 @@ main { padding-bottom: 60px; }
   }
 
   .hero-gallery {
-    max-width: 100%;
-    justify-self: start;
+    max-width: 340px;
+    width: 100%;
+    justify-self: center;
   }
 
   .gallery-main {
-    aspect-ratio: 4 / 4.7;
+    aspect-ratio: 1.18 / 1;
+    border-radius: 50%;
   }
 
   .entry {
