@@ -192,6 +192,45 @@
       object-position:center 35%;
     }
 
+    /* Editorial photographs */
+
+    .editorial-photo {
+      margin:18px 0 8px;
+      overflow:hidden;
+      border-radius:8px;
+      background:var(--surface);
+      box-shadow:var(--shadow);
+    }
+
+    .editorial-photo img {
+      display:block;
+      width:100%;
+      height:100%;
+      object-fit:cover;
+    }
+
+    .editorial-photo figcaption {
+      padding:9px 12px;
+      color:var(--muted);
+      font-size:12px;
+      letter-spacing:.02em;
+    }
+
+    .place-photo {
+      max-width:620px;
+      height:260px;
+    }
+
+    .conference-photo {
+      max-width:580px;
+      height:230px;
+    }
+
+    .prize-photo {
+      max-width:620px;
+      height:270px;
+    }
+
     section {
       padding:48px 0;
       border-bottom:1px solid var(--border);
@@ -452,6 +491,18 @@
       }
       .card-grid,.language-grid { grid-template-columns:1fr; }
       .contact-card { padding:20px; }
+
+      .place-photo {
+        height:210px;
+      }
+
+      .conference-photo {
+        height:190px;
+      }
+
+      .prize-photo {
+        height:220px;
+      }
     }
   </style>
 </head>
@@ -598,6 +649,10 @@
           <div class="entry-meta">University of Turin · Turin, Italy</div>
           <p data-lang="en">Final grade: 110/110, Cum Laude and with Merit.</p>
           <p data-lang="it">Voto finale: 110/110, lode e menzione.</p>
+          <figure class="editorial-photo place-photo">
+            <img src="campus.jpg" alt="University campus in Turin" loading="lazy">
+            <figcaption>Turin · University campus</figcaption>
+          </figure>
         </div>
       </article>
 
@@ -918,9 +973,20 @@
 
     </div>
 
-    <img src="conference1.jpg" alt="Conference photograph 1">
-    <img src="conference2.jpg" alt="Conference photograph 2">
-    <img src="conference3.jpg" alt="Conference photograph 3">
+    <figure class="editorial-photo conference-photo">
+      <img src="conference1.jpg" alt="Academic conference presentation" loading="lazy">
+      <figcaption>Academic conferences and research exchange</figcaption>
+    </figure>
+
+    <figure class="editorial-photo conference-photo">
+      <img src="conference2.jpg" alt="Virtual Physiological Human conference" loading="lazy">
+      <figcaption>VPH · International research conference</figcaption>
+    </figure>
+
+    <figure class="editorial-photo conference-photo">
+      <img src="conference3.jpg" alt="SIpEIA academic conference" loading="lazy">
+      <figcaption>SIpEIA · Ethics for AI</figcaption>
+    </figure>
   </section>
 
   <section id="awards">
@@ -934,6 +1000,11 @@
         <span data-lang="it">Premi e riconoscimenti</span>
       </h2>
     </div>
+
+    <figure class="editorial-photo prize-photo">
+      <img src="prize.jpg" alt="Academic awards and achievements" loading="lazy">
+      <figcaption>Awards and academic achievements</figcaption>
+    </figure>
 
     <div class="entry-list">
 
@@ -994,6 +1065,10 @@
           <div class="entry-meta">KU Leuven</div>
           <p data-lang="en">Research stay at KU Leuven as part of the PhD in Law under a co-tutelle agreement with the University of Bologna, focusing on the legal, ethical and epistemological implications of digital twins in healthcare.</p>
           <p data-lang="it">Periodo di ricerca presso KU Leuven nell'ambito del dottorato in Diritto in cotutela con l'Università di Bologna, dedicato alle implicazioni giuridiche, etiche ed epistemologiche dei gemelli digitali in ambito sanitario.</p>
+          <figure class="editorial-photo place-photo">
+            <img src="leuven.jpg" alt="Leuven, Belgium" loading="lazy">
+            <figcaption>Leuven · Belgium</figcaption>
+          </figure>
         </div>
       </article>
 
@@ -1181,7 +1256,7 @@
       </article>
 
       <article class="entry">
-        <div class="entry-date">2026</div>
+        <div class="entry-date"></div>
         <div class="entry-content">
           <h3>Cambridge Certificate in Advanced English – Level C1</h3>
           <div class="entry-meta">Cambridge English</div>
